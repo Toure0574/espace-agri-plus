@@ -1,0 +1,34 @@
+[
+  {
+    "nom": "Maïs",
+    "icone": "🌽",
+    "description": "Pour grossistes, commerçants et entreprises.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Arachide",
+    "icone": "🥜",
+    "description": "Collectée et stockée avec soin.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Anacarde",
+    "icone": "🌰",
+    "description": "Noix de cajou brutes pour transformateurs.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  },
+  {
+    "nom": "Karité",
+    "icone": "🌿",
+    "description": "Amandes de karité non transformées.",
+    "prix_fcfa": null,
+    "unite": "kg",
+    "disponibilite": "Sur demande"
+  }
+]
